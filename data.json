@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Математика", "category": "учёба", "amount": 4, "completed": false},
+  {"id": 2, "title": "Физика", "category": "учёба", "amount": 2, "completed": true},
+  {"id": 3, "title": "Программирование", "category": "учёба", "amount": 6, "completed": false},
+  {"id": 4, "title": "История", "category": "гуманитарные", "amount": 3, "completed": true}
+]
